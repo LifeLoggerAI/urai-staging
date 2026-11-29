@@ -1,9 +1,8 @@
 name: Protected Private Consumer Ref Verification
 
+# PAUSED 2026-11-29: automatic trigger removed; manual dispatch retained for the human steward.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 * * * *'
 
 permissions:
   contents: read
